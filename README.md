@@ -167,3 +167,10 @@ Computer Science and Engineering Student
 ## Project Status
 
 Working MVP with an AI-powered question-and-answer interface. Some planned features and database persistence may require further development.
+## Screenshots
+
+### StudyMate AI Dashboard
+![Dashboard](client/public/screenshots/dashboard.png)
+
+### AI Tutor Response
+![AI Tutor](client/public/screenshots/tutor-response.png)
