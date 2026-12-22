@@ -65,7 +65,7 @@ StudyMate-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/vennelakopanathi/StudyMate-AI.git
 cd StudyMate-AI
 ```
 
@@ -139,18 +139,15 @@ Example request:
 
 The API sends the question to Google Gemini and returns an AI-generated explanation.
 
-## AI-Assisted Development – Code0
+## Testing
 
+The application was manually tested for:
+- Submitting valid questions to the AI tutor.
+- Handling empty question input.
+- Displaying generated responses.
+- Displaying loading and error states.
 
-Code0 was used as part of the development workflow to explore AI-assisted software engineering.
-
-The following activities should be documented with the actual prompts, suggestions, independent verification, and outcomes from the development process:
-
-- Code explanation and understanding.
-- Backend code review.
-- Input validation and error-handling review.
-- Debugging assistance.
-
+The dashboard currently uses illustrative sample data and does not represent actual student performance.
 ## Future Enhancements
 
 - Persistent student learning history.
