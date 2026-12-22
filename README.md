@@ -141,6 +141,7 @@ The API sends the question to Google Gemini and returns an AI-generated explanat
 
 ## AI-Assisted Development – Code0
 
+
 Code0 was used as part of the development workflow to explore AI-assisted software engineering.
 
 The following activities should be documented with the actual prompts, suggestions, independent verification, and outcomes from the development process:
@@ -174,3 +175,34 @@ Working MVP with an AI-powered question-and-answer interface. Some planned featu
 
 ### AI Tutor Response
 ![AI Tutor](client/public/screenshots/tutor-response.png)
+---
+
+## AI Development Experience – Code0 
+## Code0 Development Activities
+
+During the development of StudyMate AI, I used the Code0 VS Code extension as a development assistant to understand the codebase, review backend implementation, and examine database integration. I independently checked the suggestions against the application code and tested the relevant workflows.
+
+### Activity 1: Understanding the Backend Workflow
+
+- **Task:** Understand how the backend processes AI tutor questions.
+- **Code0 assistance:** Asked Code0 to explain the Express backend workflow, including receiving a question, sending it to the Gemini API, and returning the generated response.
+- **Independent verification:** Reviewed `server/index.js` and compared the explanation with the implemented request-response flow.
+- **Outcome:** Improved my understanding of how the React frontend communicates with the Express backend and Gemini API.
+
+### Activity 2: Reviewing API Input Validation
+
+- **Task:** Review the validation implemented in the AI tutor API.
+- **Code0 assistance:** Asked Code0 to examine the `POST /api/tutor/ask` endpoint for empty questions, invalid input types, and questions exceeding the 1000-character limit.
+- **Independent verification:** Compared the suggestions with the backend validation logic and tested valid and invalid question inputs.
+- **Outcome:** Better understood API input validation and how invalid requests should be handled.
+
+### Activity 3: Reviewing MongoDB Integration
+
+- **Task:** Understand and review how tutor questions and generated answers are stored.
+- **Code0 assistance:** Asked Code0 to review the Mongoose model and database-saving logic used by the backend.
+- **Independent verification:** Inspected the `Question` model and the database operation in the API endpoint. Checked MongoDB Atlas to verify whether records were being stored.
+- **Outcome:** Improved my understanding of MongoDB integration, Mongoose models, and database operations.
+
+### Summary of AI-Assisted Development
+
+Code0 helped me understand and review parts of the application during development. I used its suggestions as guidance rather than accepting them without checking. I reviewed the relevant code and tested the application to understand how the implemented functionality worked.
